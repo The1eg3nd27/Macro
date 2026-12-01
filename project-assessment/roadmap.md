@@ -1,11 +1,15 @@
 # Roadmap and shared engineering workflow
 
-Updated: 2026-11-08. Scope: one privately hosted team of two or three people.
-Current checkpoint: local file persistence and complete local restore verified;
+Updated 2026-12-01. The hosted workspace roadmap covers one private team of two or three people.
+Hosted workspace checkpoint: local file persistence and complete local restore verified;
 ordered stop/resume implemented. Local AI startup and three-account access checked.
 Source/history handoff is complete. The KEY Team name and Black Studio design
 direction are confirmed. The interactive concept has not been applied to Macro.
 This document records future work, not authorization to start services or deploy.
+
+## Private assistant follow-up
+
+The first private handset checks passed on 2026-11-30. Next, test one explicitly approved source and a representative question in the same chat. The two-contact consent test and external calendar integration remain open. See the [private WhatsApp pilot results](test-results.md#private-whatsapp-pilot).
 
 ## Next work, in order
 
@@ -31,8 +35,8 @@ the selected Black Studio shell follows. Detailed knowledge decisions can be
 discussed alongside those foundation checks. A provisional remote build target
 is described in [remote setup](remote-setup.md); no machine has been purchased,
 provisioned or validated. Final sizing follows measurement.
-Netcup remains a hosting candidate. Claude and GPT will use APIs; optional local
-inference and the possible 27B model are deferred and do not block the core pilot.
+Netcup remains a hosting candidate. Claude and GPT will use APIs; the private handset pilot used a small local model.
+Sizing a larger hosted model remains open.
 
 See [the product blueprint](product-blueprint.md) and [visual comparison](design/README.md)
 for this design checkpoint. The mockups use synthetic data and do not change the app.

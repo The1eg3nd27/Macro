@@ -1,17 +1,19 @@
 # The KEY Team — project record
 
-Updated 2026-11-09. Upstream baseline `3953a658d877ddfcd8c4724e0b5d66f02de008f3`.
+Updated 2026-12-01. Upstream baseline `3953a658d877ddfcd8c4724e0b5d66f02de008f3`.
+
+On 2026-11-30 the private WhatsApp handset received a Pong, a calendar verdict and a source-backed answer from a local model. See the [private WhatsApp pilot results](test-results.md#private-whatsapp-pilot) for the tested revision, evidence and next step.
 
 The local workspace passed [file persistence](local-storage-persistence.md),
 [backup and recovery](backup-and-recovery.md) and
 [three-account access checks](team-access-and-ai.md). The two AI processes now
 start without a Google sign-in provider or a model connection. The local logout
 destination uses the active workspace origin. Real team onboarding, model
-responses, calendar connections and independent host recovery are still open.
+responses in the Macro workspace, external calendar connections and independent host recovery are still open.
 The 37 rich-text fixture failures are resolved: all 498 ordinary worker tests
 pass. The next milestone is an [earlier private server pilot](production-feasibility.md#earlier-private-team-pilot),
-before complete branding and integrations. Claude and GPT use APIs; optional
-local inference remains a later hardware decision.
+before complete branding and integrations. Claude and GPT use APIs; the hosted hardware choice
+for local inference remains open.
 
 Scope: one team with two or three users, chat, documents, file storage, search,
 tasks, AI access, and a separate team knowledge system. Reuse existing behavior

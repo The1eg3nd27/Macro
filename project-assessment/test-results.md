@@ -6,6 +6,20 @@ Baseline: `3953a658d877ddfcd8c4724e0b5d66f02de008f3`.
 Initial branch: `assessment/local-smoke-test`.
 Current branch: `assessment/server-setup`.
 
+## Private WhatsApp pilot
+
+On 2026-11-30 a paired private handset completed three end-to-end checks with the local pilot. The implementation tested was `ef2f744be5` on the local `codex/whatsapp-private-basics` branch.
+
+| Check | Observed result |
+| --- | --- |
+| Signed message and reply | One Ping produced one Pong on the handset. The provider accepted the send. Duplicate webhook delivery was also covered by automated tests. |
+| Calendar availability | The handset received **Belegt, 15:00–15:30 Uhr** for 15 January 2030. The private fixture covers 14:00–17:00 local time that day. Tests also covered free time, partial overlaps and times outside the fixture. |
+| Source-backed answer | Local Qwen2.5-1.5B-Instruct selected the pilot decision note. The handset received the note text and its source title. Three in-scope questions matched their notes in local checks. A budget question and an unrelated question returned no evidence. |
+
+All 17 pilot and availability checks passed on the final implementation. The privacy and participation pages described the pilot and both returned HTTP 200 before shutdown. The operator then stopped the receiver, model, website, tunnel, 31 project containers and project WSL distribution. The three pilot ports were closed.
+
+**Next test.** Select one real note explicitly approved for the paired chat and a representative question. Review the model approval for real data before processing the selected note. Check the answer and source, then verify the effect of correcting or withdrawing the note. The private demo used three bundled synthetic notes and a synthetic calendar. Real calendar access, consent between the personal and business WhatsApp chats, shared memory and a durable sending credential remain open.
+
 ## 2026-11-09 server inspection preparation
 
 The read-only inspection script passed syntax checks, rejected macOS and exposed

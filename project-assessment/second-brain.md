@@ -1,6 +1,8 @@
 # Shared Second Brain: findings and agreed workflow
 
-Updated: 2026-11-02. Status: source findings only; no end-to-end memory test passed.
+On 2026-11-30 the personal WhatsApp chat returned the selected text and source title from three bundled synthetic notes. A local model selected the source after a vocabulary check. The next test uses one explicitly approved real note. Automatic import, cross-domain access and correction or withdrawal of real knowledge remain open. See the [private WhatsApp pilot results](test-results.md#private-whatsapp-pilot).
+
+The shared-memory implementation findings below date from 2026-11-02.
 
 ## Inspected implementation
 

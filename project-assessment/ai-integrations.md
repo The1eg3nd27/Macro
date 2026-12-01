@@ -1,8 +1,9 @@
 # AI and MCP integration findings
 
-Updated 2026-11-08. Both local services start. Harness access and editing-worker
+Updated 2026-12-01. At the 2026-11-08 workspace check both local services started. Harness access and editing-worker
 validation were exercised with synthetic inputs. Live model and external MCP
-requests are pending. See [verification and limits](team-access-and-ai.md).
+requests through those workspace services remain pending. A separate local
+model answered a private handset question on 2026-11-30. See the [private WhatsApp pilot results](test-results.md#private-whatsapp-pilot). See [verification and limits](team-access-and-ai.md).
 
 ## Desired integration
 
